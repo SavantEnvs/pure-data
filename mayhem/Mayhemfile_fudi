@@ -1,0 +1,11 @@
+project: savantenvs/pure-data
+target: fudi
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fudi/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_fudi
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,11 @@
+project: savantenvs/pure-data
+target: maxpatch
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/maxpatch/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_maxpatch
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,12 @@
+#N struct t1 float x float y float w array a t2;
+#N struct t2 float y;
+#N canvas 0 50 450 300 12;
+#X scalar t1 50 50 3 \; 1 \; 2 \; 3 \; \;;
+#X obj 200 10 struct t1 float x float y float w array a t2;
+#X obj 200 40 plot a 0 1 0 0 10;
+#X obj 200 70 drawpolygon 0 1 0 0 w 0;
+#X obj 200 100 loadbang;
+#X obj 200 130 delay 0;
+#X msg 200 160 \; pd-x.pd mouse 52 52 1 0 \; pd-x.pd motion 55 60 0 \; pd-x.pd mouseup 55 60 1 \; pd-x.pd editmode 1 \; pd-x.pd mouse 51 51 1 2 \; pd-x.pd motion 70 70 2 \; pd-x.pd mouseup 70 70 1;
+#X connect 4 0 5 0;
+#X connect 5 0 6 0;

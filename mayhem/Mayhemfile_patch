@@ -1,0 +1,11 @@
+project: savantenvs/pure-data
+target: patch
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/patch/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_patch
+    libfuzzer: true
+    timeout: 5

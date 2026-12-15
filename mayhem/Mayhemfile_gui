@@ -1,0 +1,11 @@
+project: savantenvs/pure-data
+target: gui
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gui/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_gui
+    libfuzzer: true
+    timeout: 5

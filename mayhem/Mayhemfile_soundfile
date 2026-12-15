@@ -1,0 +1,11 @@
+project: savantenvs/pure-data
+target: soundfile
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/soundfile/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_soundfile
+    libfuzzer: true
+    timeout: 5

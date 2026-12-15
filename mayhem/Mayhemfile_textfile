@@ -1,0 +1,11 @@
+project: savantenvs/pure-data
+target: textfile
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/textfile/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_textfile
+    libfuzzer: true
+    timeout: 5

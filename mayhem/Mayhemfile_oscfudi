@@ -1,0 +1,11 @@
+project: savantenvs/pure-data
+target: oscfudi
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/oscfudi/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_oscfudi
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,4 @@
+clear;
+obj 10 10 list store 1 2;
+msg 10 40 delete 0 3;
+connect 1 0 0 0;

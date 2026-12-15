@@ -1,0 +1,16 @@
+max v2;
+#N vpatcher 20 20 400 400;
+#P inlet 10 10 15 0;
+#P outlet 10 100 15 0;
+#P number 10 40 35 9 0 0 0 3;
+#P toggle 60 40 15 0;
+#P slider 100 40 15 128 0 1;
+#P hidden newex 10 70 40 196617 metro 100;
+#P comment 10 130 100 196617 hello;
+#P connect 0 0 2 0;
+#P connect 2 0 1 0;
+#N vpatcher 30 30 200 200;
+#P newex 10 10 40 196617 t b;
+#P pop;
+#P newobj 150 10 30 196617 p sub;
+#P pop;

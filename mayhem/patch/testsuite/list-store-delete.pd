@@ -1,0 +1,8 @@
+#N canvas 0 0 450 300 12;
+#X obj 10 10 loadbang;
+#X msg 10 40 delete 2 5 \, insert 9 0 \, get 0 3 \, bang;
+#X obj 10 70 list store 1 2 3 4;
+#X obj 10 100 print;
+#X connect 0 0 1 0;
+#X connect 1 0 2 0;
+#X connect 2 0 3 0;

@@ -1,0 +1,11 @@
+project: savantenvs/pure-data
+target: expr
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/expr/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_expr
+    libfuzzer: true
+    timeout: 5

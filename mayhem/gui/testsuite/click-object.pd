@@ -1,0 +1,8 @@
+#N canvas 0 50 450 300 12;
+#X obj 30 30 osc~ 440;
+#X msg 30 80 hello;
+#X obj 200 30 loadbang;
+#X obj 200 60 delay 0;
+#X msg 200 90 \; pd-x.pd editmode 1 \; pd-x.pd mouse 35 35 1 0 \; pd-x.pd motion 60 60 0 \; pd-x.pd mouseup 60 60 1 \; pd-x.pd mouse 35 85 1 0 \; pd-x.pd mouseup 35 85 1 \; pd-x.pd key 1 65 0 \; pd-x.pd key 1 8 0 \; pd-x.pd mouse 10 10 1 0;
+#X connect 2 0 3 0;
+#X connect 3 0 4 0;
